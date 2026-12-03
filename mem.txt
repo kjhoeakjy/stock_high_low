@@ -1,0 +1,17 @@
+[mem] 21:51 used 8381 avail 7318 swap 0 py_rss 7131 load 0.68
+[mem] 21:52 used 7976 avail 7724 swap 0 py_rss 7110 load 2.68
+[mem] 21:53 used 7920 avail 7780 swap 0 py_rss 7129 load 4.42
+[mem] 21:54 used 8420 avail 7280 swap 0 py_rss 7580 load 4.43
+[mem] 21:55 used 8427 avail 7273 swap 0 py_rss 7595 load 4.53
+[mem] 21:56 used 8433 avail 7266 swap 0 py_rss 7602 load 5.00
+[mem] 21:57 used 8427 avail 7272 swap 0 py_rss 7593 load 5.40
+[mem] 21:58 used 8423 avail 7277 swap 0 py_rss 7594 load 5.52
+[mem] 21:59 used 8428 avail 7272 swap 0 py_rss 7595 load 5.55
+[mem] 22:00 used 8384 avail 7316 swap 0 py_rss 7551 load 4.80
+[mem] 22:01 used 8449 avail 7251 swap 0 py_rss 7611 load 5.14
+[mem] 22:02 used 8444 avail 7256 swap 0 py_rss 7617 load 5.26
+[mem] 22:03 used 8196 avail 7503 swap 0 py_rss 7271 load 4.56
+[mem] 22:04 used 8087 avail 7612 swap 0 py_rss 7271 load 5.09
+[mem] 22:05 used 10971 avail 4729 swap 0 py_rss 10083 load 5.18
+[mem] 22:06 used 10931 avail 4768 swap 0 py_rss 10090 load 5.55
+[mem] 22:07 used 10932 avail 4767 swap 0 py_rss 10097 load 5.57
