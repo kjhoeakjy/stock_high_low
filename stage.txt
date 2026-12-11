@@ -1,0 +1,19 @@
+[stage] 특징 생성 완료 · 메모리 6.4GB
+[run] panel (4607061, 301) in 64s; up=10451
+[stage] 학습 행렬 준비 완료 · 메모리 6.5GB
+[wf y_up] 202605 seeds=1 train=3615511 pos=8246 test=46298 pos=221 ap=0.0990 91s
+[wf y_up] 202612 seeds=1 train=3987260 pos=9628 test=21211 pos=67 ap=0.0840 100s
+[wf y_up] 재사용 10개월(202601~202611), 새로 계산 2개월
+[final y_up] 캐시 불일치 → 재학습
+[final y_up] 학습 1시드 109s
+[wf y_oc10] 202612 seeds=3 train=3987260 pos=46478 test=21211 pos=306 ap=0.0117 541s
+[wf y_oc10] 재사용 11개월(202601~202611), 새로 계산 1개월
+[final y_oc10] 캐시 불일치 → 재학습
+[final y_oc10] 학습 3시드 550s
+[wf y_lock] 202612 seeds=1 train=3987260 pos=1272 test=21211 pos=14 ap=0.2128 110s
+[wf y_lock] 재사용 3개월(202609~202611), 새로 계산 1개월
+[final y_lock] 캐시 불일치 → 재학습
+[final y_lock] 학습 1시드 118s
+[gaplive] 검증 점수 누적 100행
+[gaplive] 학습 2038761행 · 오늘 2767종목 · 155s
+[stage] 학습 완료 · 메모리 1.4GB
